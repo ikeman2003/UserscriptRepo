@@ -1,14 +1,14 @@
 // ==UserScript==
 // @name         YouTube - Hover Watch Later Button
 // @namespace    https://ikeman2003.com/
-// @version      1.0.0
+// @version      1.0.1
 // @description  Brings back the Watch Later button on thumbnail hover. Click to add, click again to remove.
 // @author       ikeman2003
 // @match        https://www.youtube.com/*
 // @grant        none
 // @run-at       document-idle
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=youtube.com
-// @homepageURL  https://github.com/ikeman2003/UserscriptRepo/main/
+// @homepageURL  https://github.com/ikeman2003/UserscriptRepo/
 // @updateURL    https://raw.githubusercontent.com/ikeman2003/UserscriptRepo/main/Userscripts/YouTube/youtube-hover-watch-later.user.js
 // @downloadURL  https://raw.githubusercontent.com/ikeman2003/UserscriptRepo/main/Userscripts/YouTube/youtube-hover-watch-later.user.js
 // ==/UserScript==
