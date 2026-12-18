@@ -48,3 +48,10 @@ Redirects several varients of Lemmy Pages to KBin for ease of navigation. *Note 
 
 ### [Discord No Reply Mentions](https://raw.githubusercontent.com/ikeman2003/UserscriptRepo/main/Userscripts/Discord/No%20Reply%20Mentions.user.js)
 Sets Mention on Reply to Off by default, and adds Alt+m as a keyboard shortcut to toggle
+
+<br />
+
+## [YouTube](https://www.youtube.com)
+
+### [YouTube Hover Watch Later Button](https://raw.githubusercontent.com/ikeman2003/UserscriptRepo/main/Userscripts/YouTube/youtube-hover-watch-later.user.js)
+Brings back the Watch Later button on thumbnail hover. Click to add a video to your Watch Later playlist, click again to remove it.<br/>
